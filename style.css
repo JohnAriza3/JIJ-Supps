@@ -3,3 +3,9 @@
     font-size: 25px;
     font-family: "Times New Roman";
 }
+
+.styled-p{
+    color: red;
+    font-size: 30px;
+    font-family: "Arial";
+}
